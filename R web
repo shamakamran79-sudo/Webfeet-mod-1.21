@@ -1,0 +1,6 @@
+cobweb-mod/
+├── src/
+├── build.gradle
+├── settings.gradle
+├── gradle.properties
+└── fabric.mod.json
